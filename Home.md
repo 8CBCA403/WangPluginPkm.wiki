@@ -2,6 +2,7 @@ Welcome to the WangPlugin wiki!
 超王插件
 
 RNG面板：
+
        method1 三代四代游走定点闪
        
        H1 BACD R   配信闪特指三代闪吉拉祈
@@ -27,7 +28,9 @@ RNG面板：
 
 多功能计算器：算PID转性格，16进制转换，55ID转64ID
 
-常用功能：  AllRibbon一键改出当前精灵全合法缎带
+常用功能：  
+
+            AllRibbon一键改出当前精灵全合法缎带
 
             ClearRecord 清除剑盾TR回忆
 
