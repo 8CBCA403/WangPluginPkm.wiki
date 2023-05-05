@@ -1,5 +1,5 @@
-Welcome to the WangPlugin wiki!
-超王插件项目地址 https://github.com/Wanghaoran86/WangPlugin
+Welcome to the WangPluginPkm wiki!
+超王插件项目地址 https://github.com/8CBCA403/WangPluginPkm
 
 RNG面板：
 
@@ -8,18 +8,28 @@ RNG面板：
                None 无类型
   
                method1 三代四代游走定点闪
+        
+               method1_Unown针对火红叶绿未知图腾
        
-               H1 BACD R   部分配信闪
+               H1_BACD_R\U\R_S  部分Gen3配信精灵
   
                method1Roaming 三代火红叶绿0V三狗
        
-               method2  method4 通常出现于GBA模拟器与method1类似
+               method2/4 通常出现于GBA模拟器与method1类似
+
+               method2/4_Unown针对火红叶绿未知图腾
+
+               method3 同method2/4
+
+               method3_Unown 同method2/4_Unown
        
                chainshiny 四代连锁闪精灵
 
                XDcolo  XD暗之旋风/Colo竞技场黑暗精灵
       
-               COLO  CHANNEL（竞技场）初训家专用
+               COLO CHANNEL 竞技场
+
+               Gen5Wild Gen5野生
       
                overworld8 剑盾路闪 三羊需多搜几下才能合法
       
@@ -65,6 +75,8 @@ RNG面板：
 
              删除全部：删除全记录精灵。
 
+             生成逼真图鉴：生成跨世代图鉴（仅支持究极日月，建议使用空档)
+
 常用功能：    
 
              AllRibbon一键改出当前精灵全合法缎带
@@ -94,7 +106,7 @@ GP1编辑器：
             等级最大：全精灵100,极巨化等级10。
 
             可以使用预制训练家信息（群友信息）导入训练家，需要新建TXT文件格式为 
-            https://github.com/Wanghaoran86/WangPlugin/blob/main/WangPlugin/Resources/text/Trainers.txt
+            https://github.com/8CBCA403/WangPluginPkm/blob/main/WangPluginPkm/Resources/text/Trainers.txt
             训练家姓名,表ID,里ID,性别,语言
             注意不要用空格，不要用空行
             
